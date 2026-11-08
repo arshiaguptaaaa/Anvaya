@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /mentor
+Disallow: /student
+Disallow: /api/
+Disallow: /pay.html
+
+Sitemap: https://anvayacareers.in/sitemap.xml
